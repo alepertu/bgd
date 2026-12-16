@@ -75,7 +75,9 @@ function Contacto() {
                 ¡Contactanos!
               </h2>
               <h3 className="text-sm md:text-base lg:text-lg text-gray-700 mt-3 md:mt-4 lg:mt-6 max-w-2xl mx-auto">
-              Compartí tu <strong>idea</strong> con nosotros, queremos escucharte y ayudarte a convertirla en una <strong>página web exitosa</strong>.
+                Compartí tu <strong>idea</strong> con nosotros, queremos
+                escucharte y ayudarte a convertirla en una{' '}
+                <strong>página web exitosa</strong>.
               </h3>
             </div>
 
@@ -160,7 +162,7 @@ function Contacto() {
                   <FaWhatsapp className="text-xl text-green-600 group-hover:scale-110 transition-transform duration-300" />
                   <div>
                     <p className="font-medium text-gray-900">WhatsApp</p>
-                    <p className="text-sm text-gray-600">097 827 767</p>
+                    <p className="text-sm text-gray-600">098 517 684</p>
                   </div>
                 </a>
 

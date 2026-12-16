@@ -11,15 +11,18 @@ function Planes() {
     router.push('/servicios');
   };
   return (
-    <section id="planes" className="bg-blue-50 min-h-screen relative overflow-hidden">
+    <section
+      id="planes"
+      className="bg-blue-50 min-h-screen relative overflow-hidden">
       <div className="max-w-5xl mx-auto md:pb-32 pb-16 md:pt-12 pt-16 md:px-0 px-6">
         <div className="mb-8 md:mb-12 text-center">
           <h2 className="text-3xl md:text-6xl font-bold text-black">
-            Planes de Diseño y
-            Desarrollo Web
+            Planes de Diseño y Desarrollo Web
           </h2>
           <h3 className="text-lg md:text-xl text-gray-600 mt-4 md:mt-6 max-w-3xl mx-auto">
-          Elegí el tipo de <strong>página web</strong> que mejor se adapte a tus necesidades y la hacemos realidad con un <strong>diseño web profesional</strong>.
+            Elegí el tipo de <strong>página web</strong> que mejor se adapte a
+            tus necesidades y la hacemos realidad con un{' '}
+            <strong>diseño web profesional</strong>.
           </h3>
         </div>
 
@@ -50,7 +53,7 @@ function Planes() {
             bullets={[
               'Todo lo de Starter',
               'Diseño multipágina desde cero',
-              'Dominio y hosting 1 año',
+              'Contenido estático',
               'Entrega 10-14 días',
               'Soporte 90 días',
               'SEO básico incluido',
@@ -67,7 +70,7 @@ function Planes() {
               'Análisis detallado',
               'Desarrollo desde cero',
               'Entrega desde 3 semanas',
-              'Soporte 6 meses',
+              'Soporte técnico extendido',
               'SEO avanzado',
               'APIs externas',
             ]}
